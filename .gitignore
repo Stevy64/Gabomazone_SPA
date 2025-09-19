@@ -150,3 +150,19 @@ temp/
 *.njsproj
 *.sln
 *.sw?
+
+# Scripts temporaires
+fix_frontend.sh
+start_frontend_quick.sh
+push_to_github.sh
+
+# Fichiers de sauvegarde
+*.backup
+package-compatible.json
+package.json.backup
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
